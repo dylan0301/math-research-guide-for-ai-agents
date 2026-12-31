@@ -1,6 +1,6 @@
-# Rules for writing and editing mathematics manuscripts
+# Manuscript rules for AI agents
 
-Use these defaults for a research paper. Follow the current instructions for the audience, venue, scope of revision, and deliverables.
+Use these rules when a researcher asks you to write, revise, or referee a mathematics paper. Start with [the agent instructions](AGENTS.md). For changes to a repository, also apply [the repository rules](mathematics-repository-rules.md). Follow the current instructions for the audience, venue, scope of revision, and deliverables.
 
 ## 1. Decide what the paper proves
 

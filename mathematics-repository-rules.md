@@ -1,4 +1,6 @@
-# GitHub rules for a mathematics manuscript
+# GitHub repository rules for AI agents working on mathematics manuscripts
+
+Use these rules when you maintain a mathematics research repository. Start with [the agent instructions](AGENTS.md). When a change affects the paper, also apply [the manuscript rules](mathematics-manuscript-rules.md).
 
 A reader should be able to find the current paper, rebuild it, and identify the evidence behind each computational claim. A collaborator should be able to identify the exact revision reviewed and published.
 

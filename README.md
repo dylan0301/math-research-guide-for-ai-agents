@@ -1,6 +1,6 @@
-# Mathematics research guide
+# Mathematics research guide for AI agents
 
-Use this guide to write a paper, check a proof, or maintain the GitHub repository behind a result. The rules are defaults. Follow the project’s mathematical conventions, coauthor agreements, and submission requirements.
+**AI agents should start with [AGENTS.md](AGENTS.md).** It explains how to handle a research question, review a proof, revise a manuscript, and verify a GitHub update. Use the two rule files below for the details of each task.
 
 | Task | Start here |
 | --- | --- |
@@ -11,24 +11,20 @@ Use this guide to write a paper, check a proof, or maintain the GitHub repositor
 | Rebuild, publish, and verify a revision | [Repository rules 13–20](mathematics-repository-rules.md#4-build-and-verification) |
 | Write formulas in a GitHub README or proof note | [Markdown rules 21–28 and examples](mathematics-repository-rules.md#6-mathematics-in-github-markdown) |
 
-## Example of a proof revision
+## Use the guide with another research project
 
-Suppose a proof gives a constant $C_r$ for each number of colors $r$, while the abstract claims a single constant $C$ works for every $r$.
+For a single task, give the agent access to this repository and the target project. A review request might read as follows.
 
-1. Identify where the proof chooses the constant. Check whether that choice depends on $r$.
-2. If the dependence remains, state that for every $r$ there exists a constant $C_r$. Flag any corollary that needs the uniform bound.
-3. Update the abstract, theorem, examples, and README consistently. Record the uniform version as an open question only after checking the literature.
-4. Rebuild the manuscript and inspect the changed pages. If publishing, verify the source and PDF on the intended branch.
+> Read the AI agent guide and both rule files. Review Lemma 4.2 in the current draft. Check whether the same witness satisfies both inequalities and trace every use of the lemma. Report the strongest justified statement, any gap, and a proposed repair. Leave the files unchanged.
 
-## Reuse in another project
+For repeated use, copy `AGENTS.md`, `mathematics-manuscript-rules.md`, and `mathematics-repository-rules.md` into the project root. If the project already has an `AGENTS.md`, keep it and incorporate the relevant instructions. Adjust relative links if the files move.
 
-Copy the two rule files into the project or link to a specific revision. For example, if both files are in the repository root, the following can go in its `AGENTS.md`.
+Record the main TeX file, verification commands, PDF policy, and publication procedure in the project’s own instructions. Pin the guide to a specific commit when a collaboration needs a stable version.
 
-```markdown
-Read mathematics-manuscript-rules.md before drafting or reviewing proofs.
-Read mathematics-repository-rules.md before editing the repository.
-Use its Markdown conventions for .md files. Keep the paper's LaTeX conventions for .tex files.
-Follow the project's build commands, PDF policy, and publication instructions.
-```
+## Example of a proof gap
 
-Record the main TeX file, build command, verification command, and PDF path alongside those instructions.
+A paper claims that for every coloring there is a common scale at which both prescribed configurations occur. The proof finds the first at a scale $s$ and the second at a scale $t$. It never establishes $s=t$ or finds a different scale that works for both.
+
+- **During a review**, identify the missing common scale, locate the dependent corollaries, and report that the proof gives separate existence statements. The original claim may still be true.
+- **During a revision**, try to prove that a common scale exists. If the gap persists, flag the change in strength before proposing a weaker theorem. Check the abstract, dependent results, and examples against what is proved.
+- **When publishing an agreed revision**, build the paper from the revised sources, inspect the affected pages, and verify the files at the remote commit.
